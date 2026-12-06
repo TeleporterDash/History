@@ -28,7 +28,7 @@
     "howler": "^2.2.4",
     "idb": "^8.0.3",
     "idb-keyval": "^6.2.2",
-    "lucide-svelte": "^0.542.0",
+    "lucide-svelte": "^0.577.0",
     "pixi.js": "^8.13.1",
     "rete": "^2.0.6",
     "svelte-dnd-action": "^0.9.64",
